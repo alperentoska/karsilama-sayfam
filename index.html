@@ -3,57 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>alperentoska</title>
+  <title>Selam</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h2>Alperen TOSKA</h2>
-    <nav>
-      <a href="#hakkimda">Hakkımda</a>
-      <a href="https://github.com/alperentoska" target="_blank">GitHub</a>
-      <a href="https://linkedin.com/in/alperen-toska-6445961b5" target="_blank">LinkedIn</a>
-    </nav>
-  </header>
+  <div id="splash" class="splash">
+    <img src="Hacking Hacker Man GIF by PERFECTL00P.gif" alt="Açılış GIF" class="splash-gif">
+    <div class="splash-yazi">Hoşgeldiniz</div>
+  </div>
 
-  <main>
-    <section class="giris">
-      <h1>Selam, ben TOSKA.</h1>
-      <p>HTML ve CSS öğreniyorum. Bu da kendi başıma denediğim ufak karşılama sayfam.</p>
-      <nav class="butonlar">
-        <a href="mailto:alperentoska@gmail.com" class="buton">Bana Yaz</a>
-        <a href="https://github.com/alperentoska" target="_blank" class="buton buton-ikinci">GitHub</a>
-        <a href="https://linkedin.com/in/alperen-toska-6445961b5" target="_blank" class="buton buton-ikinci">LinkedIn</a>
-      </nav>
-    </section>
+  <div class="kapsayici">
 
-    <section id="hakkimda" class="kartlar">
-      <article class="kart">
-        <h3>Neler Yapıyorum?</h3>
-        <p>Şu an temel HTML, CSS ve Flexbox mantığını oturtmaya çalışıyorum.</p>
-      </article>
+    <div class="ust-kisim">
+      <h2>Alperen TOSKA</h2>
+      <div class="menu">
+        <a href="#hakkimda" id="hakkimda-link">Hakkımda</a>
+        <a href="https://github.com/alperentoska" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/alperen-toska-6445961b5" target="_blank">LinkedIn</a>
+      </div>
+    </div>
 
-      <article class="kart">
-        <h3>Hedef</h3>
-        <p>Zamanla daha kapsamlı sayfalar ve kendi küçük projelerimi yapmak.</p>
-      </article>
-    </section>
+    <div class="ana-icerik">
+      <div class="giris">
+        <h1>Selam, ben TOSKA.</h1>
+        <p>HTML ve CSS öğreniyorum. Bu da kendi başıma denediğim ufak karşılama sayfam.</p>
+        <div class="butonlar">
+          <a href="mailto:alperentoska@gmail.com" class="buton">Bana Yaz</a>
+          <a href="https://github.com/alperentoska" target="_blank" class="buton buton-ikinci">GitHub</a>
+          <a href="https://linkedin.com/in/alperen-toska-6445961b5" target="_blank" class="buton buton-ikinci">LinkedIn</a>
+        </div>
+      </div>
 
-    <section class="ilgi-alanlari">
-      <h3>İlgi Alanlarım</h3>
-      <ul class="etiketler">
-        <li>Web Geliştirme</li>
-        <li>Python</li>
-        <li>Oyun Geliştirme</li>
-        <li>Yapay Zeka</li>
-      </ul>
-    </section>
-  </main>
+      <div id="hakkimda" class="kartlar">
+        <div class="kart">
+          <h3>Neler Yapıyorum?</h3>
+          <p>Şu an temel HTML, CSS ve Flexbox mantığını oturtmaya çalışıyorum.</p>
+        </div>
 
-  <footer>
-    <p>2026 - Alperen TOSKA</p>
-  </footer>
+        <div class="kart">
+          <h3>Hedef</h3>
+          <p>Zamanla daha kapsamlı sayfalar ve kendi küçük projelerimi yapmak.</p>
+        </div>
+      </div>
+
+      <div class="ilgi-alanlari">
+        <h3>İlgi Alanlarım</h3>
+        <div class="etiketler">
+          <div class="etiket">Web Geliştirme</div>
+          <div class="etiket">Python</div>
+          <div class="etiket">Oyun Geliştirme</div>
+          <div class="etiket">Yapay Zeka</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="alt-kisim">
+      <p>2026 - Alperen TOSKA</p>
+    </div>
+
+  </div>
+
+  <script>
+    const splash = document.getElementById("splash");
+
+    setTimeout(function () {
+      splash.classList.add("gizle");
+    }, 3500);
+
+    const hakkimdaLink = document.getElementById("hakkimda-link");
+    let tiklamaSayisi = 0;
+
+    hakkimdaLink.addEventListener("click", function (olay) {
+      olay.preventDefault();
+      tiklamaSayisi = tiklamaSayisi + 1;
+
+      if (tiklamaSayisi === 5) {
+        hakkimdaLink.textContent = "Leyla dur artık!";
+        hakkimdaLink.classList.add("uyari");
+      }
+    });
+  </script>
 
 </body>
 </html>
